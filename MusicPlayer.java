@@ -12,7 +12,7 @@ public class MusicPlayer{
 
 
         Scanner sc = new Scanner(System.in);
-        String filePath = "MontagemElder.wav";
+        String filePath = "Music.wav";
         File file = new File(filePath);
         System.out.println("\n*** JAVA MUSIC PLAYER ***");
         

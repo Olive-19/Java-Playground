@@ -11,7 +11,7 @@ public class AlarmClock{
         Scanner sc = new Scanner(System.in);
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("HH:mm:ss");
         LocalTime alarmTime = null;
-        String filePath = "MontagemElder.wav";
+        String filePath = "Music.wav";
 
         System.out.println("\n\n*** JAVA ALARM CLOCK ***");
         
