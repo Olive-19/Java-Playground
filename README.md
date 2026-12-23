@@ -1,108 +1,112 @@
 # Java Playground
 
-## Developer: Mohammed Fahad Shamsi
-## GitHub: Olive-19
-## Year: 2025
+#### Developer: Mohammed Fahad Shamsi
+#### GitHub: Olive-19
+#### Year: 2025
+
+---
 
 Welcome to my personal collection of Java projects! This repository houses a variety of console-based application programs, classic games, utilities and problem-solvers that I built back in my first-year of College to strengthen my foundations in Java programming language.
 
+---
+
 ### Project Directory & Overview
 
-1) Alarm Clock
+### 1) Alarm Clock
 
-**Source File:** AlarmClock.java, AlarmClock2.java & MontagemElder.wav
+* **Source File:** AlarmClock.java, AlarmClock2.java & Music.wav
 
 A console-based time utility that tracks system time and triggers an audio alert (MontagemElder.wav) when the user-specified alarm time is reached
 
+---
 
+### 2) CountDown Timer
 
-2) CountDown Timer
-
-**Source File:** CountDownTimer.java
+* **Source File:** CountDownTimer.java
 
 A terminal-based timer application utilizing time delays and loop control to count down from a specified time duration
 
+---
 
+### 3) Music Player
 
-3) Music Player
-
-**Source File:** MusicPlayer.java & MontagemElder.wav
+* **Source File:** MusicPlayer.java & Music.wav
 
 A local console audio player to load, play, pause and reset '.wav' audio files.
 
+---
 
+### 4) Banking System
 
-4) Banking System
-
-**Source File:** BankingSystem.java
+* **Source File:** BankingSystem.java
 
 A console-based financial application to manage accounts, check balances and process deposits and withdrawals with input validation.
 
+---
 
+### 5) Slot Machine Game
 
-5) Slot Machine Game
-
-**Source File:** SlotMachine.java
+* **Source File:** SlotMachine.java
 
 An interactive terminal based casino game featuring randomized symbol generation, betting logic, payout collecions, and balance tracking.
 
+---
 
+### 6) Dice Roller Game
 
-6) Dice Roller Game
-
-**Source File:** DiceRoller.java
+* **Source File:** DiceRoller.java
 
 A console utility and mini-game simulating dice rolls using randomized number generation and ASCII dice face rendering.
 
+---
 
+### 7) Hangman Game
 
-7) Hangman Game
-
-**Source File:** Hangman.java & words.txt
+* **Source File:** Hangman.java & words.txt
 
 A classic word-guessing console game utilizing a question bank(words.txt), character arrays to track hidden letters and conditional logic to render progressive hangman stages.
 
+---
 
+### 8) Quiz Game
 
-8) Quiz Game
-
-**Source File:** QuizGame.java
+* **Source File:** QuizGame.java
 
 A terminal based trivia quiz game, utilizing a question bank, score tracking and conditional branching
 
+---
 
+### 9) Tic-Tac-Toe Game
 
-9) Tic-Tac-Toe Game
-
-**Source File:** TicTacToe.java
+* **Source File:** TicTacToe.java
 
 A two player interactive grid-based game featuring win-condition checking and board state rendering.
 
+---
 
+### 10) Rock, Paper, Scissor Game
 
-10) Rock, Paper, Scissor Game
-
-**Source File:** RockPaperScissor.java
+* **Source File:** RockPaperScissor.java
 
 A one-player terminal game between user and the computer with randomized choice selection and score evaluation.
 
+---
 
+### 11) Number Guessing Game
 
-11) Number Guessing Game
-
-**Source File:** NumberGuessingGame.java
+* **Source File:** NumberGuessingGame.java
 
 An interactive guessing game based-on randomized number generation, score-tallies and user feedback loops.
 
+---
 
+### 12) Currency Coverter 
 
-12) Currency Coverter 
-
-**Source File:** CurrencyConverter.java
+* **Source File:** CurrencyConverter.java
 
 A console-based conversion utility using exchange rates and arithmetic logic to convert amounts between currencies and display calculated results.
 
-
+---
 
 ## Getting Started
 To compile and run any of these projects, you will need a standard Java Development Kit (JDK) installed on your system.
@@ -119,3 +123,5 @@ Example: java Hangman
 
 Feel free to fork the repository, add your own ridiculous features, or drop a star if you enjoyed the humour. 
 If you find a bug..... Well, it's not a bug Comrade. I deny its existence.
+
+---
