@@ -122,6 +122,6 @@ Example: java Hangman
 
 
 Feel free to fork the repository, add your own ridiculous features, or drop a star if you enjoyed the humour. 
-If you find a bug..... Well, it's not a bug Comrade. I deny its existence.
+If you find a bug..... Well, it's not a bug Comrade. Its a established feature.
 
 ---
